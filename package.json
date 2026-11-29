@@ -1,0 +1,8 @@
+{
+  "name": "multiview-pro-v3-vercel",
+  "version": "3.0.0",
+  "description": "Unlimited Multi-View Browser & YouTube Dashboard with Built-in Web Proxy (1000+ Tabs) \u2014 Zero-Config Vercel Ready",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
